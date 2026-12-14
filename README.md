@@ -14,6 +14,7 @@ You can find me on [LinkedIn](https://www.linkedin.com/in/andreaskotala).
 I enjoy experimenting with software, electronics, and game development.
 
 ## 🚀 Projects
+- **Jelpo (private)** - AI-powered service marketplace for requesting and comparing quotes from businesses across Finland, built with React, TypeScript, Firebase, Cloud Functions, and Stripe. [jelpo.fi](https://jelpo.fi)
 - **GigZap (private)** - Published iOS and Android app for finding and managing gig work, built with Flutter, Firebase, Cloud Functions, and Stripe.
 - **[talofix-react-native](https://github.com/andytrix/talofix-react-native)** - TaloFix is a mobile application for housing companies, residents, maintenance teams, and service partners.
 - **[holiday-calendar](https://github.com/andytrix/holiday-calendar.git)** - Holiday Calendar is a native Android application that allows users to browse public holidays by country and year.
